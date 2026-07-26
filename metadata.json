@@ -1,0 +1,6 @@
+{
+  "name": "ByteForge - Next-Gen PC Components & Rig Builder",
+  "description": "Modern e-commerce platform for high-performance PC hardware, custom GPU/CPU releases, real-time PC builder configurator, and instant checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
